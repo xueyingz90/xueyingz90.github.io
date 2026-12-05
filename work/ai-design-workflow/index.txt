@@ -3,32 +3,35 @@
 3:I[97363,["$2"],"default"]
 4:I[46305,["$2"],"default"]
 5:"/_next/static/chunks/0tg098pwsh7zr.js"
-6:"/_next/static/chunks/0mr2iznagk2hc.js"
-7:"/_next/static/chunks/2dzw9j6m43ang.js"
-8:I[51196,["$2","$5","$6","$7"],""]
-9:I[22098,["$2"],"PortfolioSound"]
-a:"PortfolioReturnTransition"
-b:I[41110,["$2"],"$a"]
-d:I[63317,["$2","$5"],"WorkMediaReveal"]
-12:I[43648,["$2"],"OutletBoundary"]
-13:"$Sreact.suspense"
-15:"ViewportBoundary"
-16:I[43648,["$2"],"$15"]
-18:"MetadataBoundary"
-19:I[43648,["$2"],"$18"]
-1b:I[4412,["$2"],"default",1]
+6:"/_next/static/chunks/38g6z72f_whg1.js"
+7:"/_next/static/chunks/1ggmal1aztms3.js"
+8:"/_next/static/chunks/34lhf83dyl53n.js"
+9:I[51196,["$2","$5","$6","$7","$8"],""]
+a:I[22098,["$2"],"PortfolioSound"]
+b:"PortfolioReturnTransition"
+c:I[41110,["$2"],"$b"]
+e:I[63317,["$2","$5"],"WorkMediaReveal"]
+13:I[43648,["$2"],"OutletBoundary"]
+14:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[43648,["$2"],"$16"]
+19:"MetadataBoundary"
+1a:I[43648,["$2"],"$19"]
+1c:I[4412,["$2"],"default",1]
 :HL["/_next/static/chunks/13oyzjyb423vo.css","style"]
-:HL["/_next/static/chunks/3gu4ztoref1g_.css","style"]
-:HL["/_next/static/chunks/0eny5p-c7rt2f.css","style"]
-f:X
-10:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L11",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3gu4ztoref1g_.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/0eny5p-c7rt2f.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/0mr2iznagk2hc.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/2dzw9j6m43ang.js","async":true,"nonce":"$undefined"}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":false,"v":null}}]]
-e:[["children",{"s":{"n":"slug","t":"d","k":"ai-design-workflow","s":[]},"h":66048,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
-c:[["children",{"s":"work","h":131584,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/0tg098pwsh7zr.js","async":true,"nonce":"$undefined"}]],["$","$Ld",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]]}],"p":false,"v":null},"c":"$Qe"}]]
-0:{"P":null,"c":["","work","ai-design-workflow",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/13oyzjyb423vo.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/2buz72nby3mes.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","children":["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main","children":"跳到主要内容"}],["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"not-found","children":[["$","span",null,{"children":"404 / NOT FOUND"}],["$","h1",null,{"children":"A little off track."}],["$","p",null,{"children":"这个页面还不存在，回到作品集继续浏览。"}],["$","$L8",null,{"href":"/","children":"返回首页 ↗"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L9",null,{}],["$","$Lb",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":"$L17"}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":"$L1a"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1b",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/13oyzjyb423vo.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"2q94esDCt-y8xamxPgsl7"}
-1c:I[35619,["$2","$5","$6","$7"],"AiWorkflowCase"]
-f:C
-11:["$","$L1c",null,{"next":{"slug":"b2b-marketplace","titleZh":"B端商城体验设计"}}]
-17:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-1d:I[28035,["$2"],"IconMark"]
-14:null
-1a:[["$","title","0",{"children":"AI 设计工作流探索 — 张雪莹"}],["$","meta","1",{"name":"description","content":"雪莹的个人设计作品集。探索 AI 产品体验、AI 设计工作流、智能终端、商业产品与营销视觉。"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/icon.svg?icon.0491i68b3b_yx.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1d","4",{}]]
+:HL["/_next/static/chunks/37knyyhcul0u0.css","style"]
+:HL["/_next/static/chunks/2q8jnuqxrfkef.css","style"]
+:HL["/_next/static/chunks/0zn9l1bspfiv8.css","style"]
+:HL["/_next/static/chunks/3lnfwne3d_r15.css","style"]
+10:X
+11:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L12",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/37knyyhcul0u0.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/2q8jnuqxrfkef.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/_next/static/chunks/0zn9l1bspfiv8.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","3",{"rel":"stylesheet","href":"/_next/static/chunks/3lnfwne3d_r15.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/38g6z72f_whg1.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1ggmal1aztms3.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/34lhf83dyl53n.js","async":true,"nonce":"$undefined"}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":false,"v":null}}]]
+f:[["children",{"s":{"n":"slug","t":"d","k":"ai-design-workflow","s":[]},"h":66048,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
+d:[["children",{"s":"work","h":131584,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/0tg098pwsh7zr.js","async":true,"nonce":"$undefined"}]],["$","$Le",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]]}],"p":false,"v":null},"c":"$Qf"}]]
+0:{"P":null,"c":["","work","ai-design-workflow",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/13oyzjyb423vo.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/2buz72nby3mes.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","children":["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main","children":"跳到主要内容"}],["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"not-found","children":[["$","span",null,{"children":"404 / NOT FOUND"}],["$","h1",null,{"children":"A little off track."}],["$","p",null,{"children":"这个页面还不存在，回到作品集继续浏览。"}],["$","$L9",null,{"href":"/","children":"返回首页 ↗"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$La",null,{}],["$","$Lc",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":"$L18"}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":"$L1b"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1c",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/13oyzjyb423vo.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"jzKtyxOi94ewV7xZEtn0n"}
+1d:I[35619,["$2","$5","$6","$7","$8"],"AiWorkflowCase"]
+10:C
+12:["$","$L1d",null,{"next":{"slug":"smart-device-experience","titleZh":"智能终端视觉体验"}}]
+18:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1e:I[28035,["$2"],"IconMark"]
+15:null
+1b:[["$","title","0",{"children":"AI 设计工作流探索 — 张雪莹"}],["$","meta","1",{"name":"description","content":"雪莹的个人设计作品集。探索 AI 产品体验、AI 设计工作流、智能终端、商业产品与营销视觉。"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/icon.svg?icon.0491i68b3b_yx.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1e","4",{}]]

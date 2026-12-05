@@ -1,7 +1,10 @@
 :HL["/_next/static/chunks/13oyzjyb423vo.css","style"]
-:HL["/_next/static/chunks/3gu4ztoref1g_.css","style"]
-:HL["/_next/static/chunks/0eny5p-c7rt2f.css","style"]
+:HL["/_next/static/chunks/37knyyhcul0u0.css","style"]
+:HL["/_next/static/chunks/2q8jnuqxrfkef.css","style"]
+:HL["/_next/static/chunks/0zn9l1bspfiv8.css","style"]
+:HL["/_next/static/chunks/3lnfwne3d_r15.css","style"]
+:HL["/images/marketing/overview-gradient.png","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"commercial-product-experience","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"work","h":131168,"c":"$Q2"}]]
-0:{"b":"2q94esDCt-y8xamxPgsl7","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"jzKtyxOi94ewV7xZEtn0n","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
