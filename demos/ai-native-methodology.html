@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><meta name="description" content="AI Native 设计方法论 · 设计作品集"><title>AI Native 设计方法论</title><style>
+:root{--bg:#f5f5f2;--paper:#fff;--ink:#1d2529;--muted:#6f777c;--line:#dce0df;--accent:#245ce3;--tint:#edf2ff;--soft:#f8f9f8;--serif:Georgia,'Times New Roman',serif}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;-webkit-font-smoothing:antialiased}button{font:inherit}a{color:inherit}.page{max-width:1600px;margin:auto;padding:30px 4.2% 25px}.masthead{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:18px;font-size:11px;letter-spacing:1.7px}.brand{display:flex;align-items:center;gap:12px;font-weight:650}.brand i{width:17px;height:17px;background:var(--accent);display:block;border-radius:5px;position:relative}.brand i:after{content:'';position:absolute;border:1px solid white;inset:4px;border-radius:50%}.top-right{display:flex;gap:24px;align-items:center;color:var(--muted)}.print{background:transparent;border:1px solid #cbd0d2;border-radius:24px;padding:7px 13px;color:#515a61;font-size:11px;letter-spacing:.3px;cursor:pointer}.print:hover{background:white}.print:focus-visible{outline:3px solid var(--accent);outline-offset:4px}.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:50px;align-items:end;padding:37px 0 29px}.eyebrow{color:var(--accent);font-size:10px;font-weight:700;letter-spacing:2px;margin:0 0 14px}.hero h1{font-size:clamp(30px,3.2vw,50px);line-height:1.2;letter-spacing:-1.8px;margin:0 0 12px;font-weight:650}.subtitle{color:var(--muted);font-size:12px;letter-spacing:1.1px;margin:0}.hero-copy{max-width:570px;margin:0;font-size:14px;line-height:1.9;color:#596269}.hero-copy strong{font-weight:600;color:var(--ink)}.principles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:0 0 24px}.principle{display:flex;gap:13px;padding:15px 17px;border:1px solid var(--line);border-radius:10px}.principle b{font-family:var(--serif);font-size:23px;color:var(--accent);font-style:italic;font-weight:400}.principle h2{font-size:13px;margin:0 0 5px;font-weight:600}.principle p{font-size:11px;line-height:1.6;color:var(--muted);margin:0}.panel{border:1px solid var(--line);border-radius:16px;background:var(--paper);padding:25px 25px 21px}.section-head{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-bottom:24px}.section-head h2{font-size:15px;letter-spacing:-.2px;margin:0;font-weight:600}.micro{color:var(--muted);font-size:10px;letter-spacing:1px}.pill{font-size:10px;color:var(--accent);border:1px solid #d0dcfc;border-radius:20px;padding:6px 10px;background:var(--tint);letter-spacing:.4px;white-space:nowrap}.workflow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:17px}.step{position:relative;background:var(--soft);border:1px solid #e4e7e8;border-radius:10px;padding:18px 16px 13px}.step:not(:last-child):after{content:'→';position:absolute;right:-15px;top:58px;color:#98a1a9;font-size:15px;z-index:1}.step-no{font:italic 31px var(--serif);color:var(--accent);display:block;margin-bottom:14px}.step h3{font-size:19px;font-weight:600;margin:0 0 7px}.step-en{font-size:9px;letter-spacing:1.2px;color:var(--muted);margin:0 0 19px}.task{border-top:1px solid var(--line);padding-top:11px;margin-top:10px;min-height:62px}.task label{display:block;font-size:9px;letter-spacing:1px;font-weight:700;margin-bottom:5px}.task p{font-size:11px;line-height:1.75;margin:0;color:#626b72}.task.ai label{color:var(--accent)}.output{margin-top:14px;padding:10px 0 0;border-top:1px solid var(--line);font-size:10px;color:#35424d;line-height:1.6}.output span{display:block;font-size:9px;color:var(--muted);margin-bottom:4px;letter-spacing:1px}.loop{margin:18px 10px 0;display:flex;align-items:center;gap:14px;color:var(--accent);font-size:11px}.loop:before{content:'↖';font-size:22px}.loop:after{content:'';height:11px;border-bottom:1px solid #aebfea;border-right:1px solid #aebfea;flex:1;align-self:flex-start}.gate{display:flex;gap:10px;align-items:center;margin-top:19px;padding-top:15px;border-top:1px solid var(--line);font-size:11px;color:var(--muted);line-height:1.8}.gate b{font-size:10px;color:var(--ink);white-space:nowrap}.bottom{margin-top:22px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px}.bottom-card{padding:0 17px 0 0;border-right:1px solid var(--line)}.bottom-card:last-child{border-right:0}.bottom-card h2{font-size:12px;margin:0 0 9px}.bottom-card p{margin:0;font-size:11px;color:#6f777c;line-height:1.8}.footer{display:flex;justify-content:space-between;gap:20px;margin-top:27px;padding-top:15px;border-top:1px solid var(--line);color:#92999e;font-size:9px;letter-spacing:.6px}.footer b{color:#515c64;font-weight:500}.capability{--accent:#6550bf;--tint:#f3f0fc}.capability .hero{grid-template-columns:1.2fr 1fr}.capability .hero h1{font-size:clamp(29px,3vw,46px)}.core-line{display:flex;justify-content:space-between;align-items:center;padding:17px 21px;background:#252a30;border-radius:11px;color:white;margin:0 0 22px;gap:18px}.core-line h2{font-size:17px;font-weight:500;margin:0}.core-line p{color:#c7cbd2;font-size:11px;margin:0}.core-line .small{font-size:9px;letter-spacing:1.3px;color:#baafe9;display:block;margin-bottom:7px}.arch-layout{display:grid;grid-template-columns:minmax(0,2.5fr) minmax(240px,1fr);gap:20px;align-items:start}.architecture{padding:22px}.architecture .section-head{margin-bottom:17px}.layer{display:grid;grid-template-columns:125px minmax(0,1fr);gap:18px;align-items:center}.layer-label .num{font-family:var(--serif);font-style:italic;font-size:21px;color:#aaa1c6;margin-bottom:5px;display:block}.layer-label h3{font-size:13px;margin:0 0 5px;font-weight:600}.layer-label p{font-size:8px;letter-spacing:1px;color:var(--muted);margin:0;line-height:1.5}.nodes{display:grid;gap:9px}.nodes.three{grid-template-columns:repeat(3,minmax(0,1fr))}.nodes.four{grid-template-columns:repeat(4,minmax(0,1fr))}.node{padding:13px 12px;background:#f8f8fa;border:1px solid #e5e4ea;border-radius:9px;min-width:0}.node h4{font-size:12px;font-weight:600;margin:0 0 7px;line-height:1.6}.node .tag{font-size:9px;color:var(--accent);display:block;margin-bottom:6px}.node p{font-size:10px;line-height:1.8;margin:0;color:var(--muted)}.connector{height:28px;display:flex;gap:9px;align-items:center;margin-left:143px;color:#8a819f;font-size:9px}.connector:before{content:'↑';font-size:16px}.connector:after{content:'';height:1px;flex:1;background:#e7e4ef}.product-node{background:var(--tint);border:1px solid #dfd8ef;border-radius:10px;padding:14px 16px}.product-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:11px;gap:10px}.product-title h4{font-size:17px;font-weight:600;margin:0}.product-title span{font-size:9px;color:var(--accent)}.chain{display:flex;align-items:center;gap:9px;font-size:11px;flex-wrap:wrap}.chain b{font-weight:500;padding:7px 10px;background:white;border-radius:5px;border:1px solid #e4dff1}.chain i{font-style:normal;color:#a9a0bf}.product-node p{font-size:10px;color:#716882;line-height:1.8;margin:10px 0 0}.sidebar{display:grid;gap:15px}.evidence{padding:21px;border:1px solid var(--line);border-radius:13px;background:#fff}.evidence h2{font-size:14px;margin:0 0 6px;font-weight:600}.evidence .intro{font-size:10px;line-height:1.7;color:var(--muted);margin:0 0 17px}.proof{margin-top:14px;padding-top:13px;border-top:1px solid var(--line)}.proof h3{font-size:11px;margin:0 0 5px;font-weight:600;display:flex;justify-content:space-between;gap:5px}.proof h3 span{font-size:9px;color:var(--accent);font-weight:400}.proof p{font-size:10px;line-height:1.85;color:var(--muted);margin:0}.note-box{border-radius:12px;padding:18px 20px;background:#ebe9e4}.note-box h2{font-size:12px;font-weight:600;margin:0 0 8px}.note-box p{font-size:10px;line-height:1.9;color:#6f6d69;margin:0}.cap-caption{margin:17px 0 0;padding-top:13px;border-top:1px solid var(--line);font-size:10px;line-height:1.8;color:var(--muted)}
+@media(min-width:1450px){.page{padding-top:35px}.hero{padding-top:42px;padding-bottom:34px}.step{padding:22px 20px 17px}.task{min-height:67px}.architecture{padding:25px}.node{padding:15px}.connector{height:32px}}
+@media(max-width:1050px){.page{padding:24px 3%}.hero{gap:25px}.hero-copy{font-size:12px}.workflow{gap:11px}.step{padding:15px 11px}.step:not(:last-child):after{right:-11px;font-size:12px}.step h3{font-size:16px}.task{min-height:76px}.arch-layout{grid-template-columns:1fr}.sidebar{grid-template-columns:1.8fr 1fr}.evidence{padding:18px}.evidence .intro{margin-bottom:10px}.proofs{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.proof{margin-top:0}.layer{grid-template-columns:120px 1fr}.connector{margin-left:138px}}
+@media(max-width:700px){.page{padding:20px}.top-right>span{display:none}.masthead{font-size:9px}.hero,.capability .hero{grid-template-columns:1fr;gap:20px;padding:29px 0 24px}.hero h1,.capability .hero h1{font-size:32px;letter-spacing:-1px}.hero-copy{font-size:13px}.principles{grid-template-columns:1fr;gap:8px;margin-bottom:17px}.principle{padding:12px 14px}.principle b{width:24px}.panel{padding:19px 16px}.section-head{align-items:flex-start;gap:12px;margin-bottom:18px}.section-head h2{font-size:13px}.workflow{grid-template-columns:1fr;gap:20px}.step{padding:17px;display:grid;grid-template-columns:48px 1fr;column-gap:10px}.step-no{grid-row:1/3;font-size:30px;margin:0}.step h3{font-size:19px}.step-en{margin:0 0 7px}.task{min-height:0;margin:7px 0 0;padding-top:9px;grid-column:2}.task p{font-size:12px}.output{grid-column:2;margin-top:10px}.step:not(:last-child):after{content:'↓';right:auto;left:29px;top:auto;bottom:-19px;font-size:15px}.loop{margin:15px 0 0;font-size:10px;line-height:1.8;gap:8px}.loop:after{min-width:10px}.gate{align-items:flex-start;font-size:10px}.bottom{grid-template-columns:1fr;gap:17px}.bottom-card{border-right:0;border-bottom:1px solid var(--line);padding-bottom:15px}.bottom-card:last-child{border-bottom:0}.bottom-card p{font-size:12px}.footer{font-size:8px;line-height:1.7}.footer>span{max-width:58%}.core-line{align-items:flex-start;flex-direction:column;padding:18px;gap:10px}.core-line h2{font-size:16px}.core-line p{font-size:10px;line-height:1.8}.arch-layout{gap:15px}.layer{grid-template-columns:1fr;gap:10px}.layer-label{display:flex;align-items:baseline;gap:9px}.layer-label .num{font-size:17px;margin:0}.layer-label h3{font-size:13px;margin:0}.layer-label p{font-size:7px}.nodes.three{grid-template-columns:1fr}.nodes.four{grid-template-columns:repeat(2,minmax(0,1fr))}.node{padding:12px}.node h4{font-size:12px}.node p{font-size:11px}.connector{margin-left:0;height:31px}.product-title{align-items:flex-start}.chain{gap:5px;font-size:10px}.chain b{padding:6px}.product-node{padding:13px}.product-node p{font-size:11px}.sidebar{grid-template-columns:1fr}.proofs{grid-template-columns:1fr;gap:13px}.proof p,.note-box p{font-size:11px}.footer{margin-top:22px}.micro{font-size:8px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{@page{size:A3 landscape;margin:10mm}body{background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}.page{max-width:none;padding:0}.print{display:none}.hero{padding:24px 0}.panel,.evidence,.note-box,.step,.layer{break-inside:avoid}.footer{margin-top:18px}.arch-layout{grid-template-columns:minmax(0,2.5fr) minmax(240px,1fr)}.sidebar{display:grid;grid-template-columns:1fr}.proofs{display:block}.proof{margin-top:14px}.bottom{margin-top:18px}}
+
+
+:root { color-scheme: light; --bg:#fdfdfd; --ink:#101010; --muted:#505050; --line:#e3e3e3; --accent:#101010; --tint:#f1f1f1; }
+.page { padding-inline: 5.2%; }
+.masthead { border:0; padding-bottom:0; }
+.brand { border-radius:999px; background:#efefef; padding:8px 13px; letter-spacing:.7px; }
+.brand i { display:none; }
+.print { background:#191919; color:white; border:0; border-radius:9px; padding:9px 13px; }
+.print:hover { background:#363636; }
+.hero { display:block; padding:38px 0 28px; }
+.eyebrow { color:#555; }
+.hero h1 { font-size:clamp(32px,4.2vw,62px); font-weight:650; }
+.hero-copy { margin-top:15px; max-width:690px; color:#444; }
+.principle { border:0; background:#f2f2f2; border-radius:16px; }
+.principle b { color:#1b1b1b; }
+.panel { border:0; background:transparent; padding:12px 0 0; }
+.section-head { margin-bottom:35px; }
+.pill { border:0; }
+.workflow { gap:16px; padding:10px 0 17px; }
+.step { --card-ink:#111; --card-muted:#292929; --card-line:#0003; color:var(--card-ink); background:#dedede; border:0; border-radius:24px; padding:18px 16px; }
+.step:nth-child(odd) { transform:translateY(9px); }
+.step:nth-child(even) { transform:translateY(-9px) rotate(-2deg); }
+.step:nth-child(3) { background:#8eb5ff; transform:translateY(10px) rotate(1.8deg); }
+.step:first-child,.step:last-child { background:#080808; --card-ink:#fff; --card-muted:#e0e0e0; --card-line:#ffffff38; }
+.step:last-child { transform:translateY(-9px); }
+.step:not(:last-child):after { content:none; }
+.step-no { display:grid; width:36px; height:36px; place-items:center; font:600 11px/1 sans-serif; border-radius:50%; color:inherit; background:#0002; margin:0 0 25px; }
+.step:first-child .step-no,.step:last-child .step-no { background:#fff3; }
+.step h3 { font-size:clamp(15px,1.44vw,22px); }
+.step-en,.task p,.output span { color:var(--card-muted); }
+.task,.output { border-color:var(--card-line); }
+.task.ai label,.output { color:inherit; }
+.loop { color:#282828; }
+.loop:after { border-color:#a3a3a3; }
+@media(max-width:850px) {
+  .workflow { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .workflow .step { transform:none; }
+}
+@media(max-width:700px) {
+  .hero { padding-top:28px; }
+  .workflow { grid-template-columns:1fr; }
+  .step { padding:18px; }
+  .step-no { margin:0; }
+  .section-head { margin-bottom:14px; }
+}
+@media print { .workflow .step { transform:none; } }
+
+.workflow .step { padding-block: 18px; }
+.workflow .step-no { margin-bottom: 13px; }
+.workflow .step h3 { margin-bottom: 4px; }
+.workflow .step-en { margin-bottom: 9px; }
+.workflow .task { min-height: 0; margin-top: 8px; padding-top: 7px; }
+.workflow .task label { margin-bottom: 3px; }
+.workflow .output { margin-top: 9px; padding-top: 7px; }
+.workflow .output span { margin-bottom: 3px; }
+@media(max-width:700px) {
+  .workflow .step-no { margin-bottom: 0; }
+  .workflow .step-en { margin-bottom: 4px; }
+}
+
+@media (min-width:851px) and (hover:hover) and (pointer:fine) {
+  .workflow .step { transition: transform 260ms cubic-bezier(.2,.75,.25,1), box-shadow 260ms ease; }
+  .workflow .step:has(~ .step:hover) { translate: -9px 0; }
+  .workflow .step:hover ~ .step { translate: 9px 0; }
+  .workflow .step { transition-property: transform, translate, box-shadow; }
+  .workflow .step:hover { transform: translateY(-5px) scale(1.055); z-index: 2; box-shadow: 0 14px 28px #0002; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .workflow .step { transition-duration: 0s; }
+}
+
+.masthead { justify-content: flex-end; }
+
+.wf-page {
+  min-height: calc(100svh - 35px);
+  padding: 20px 0 48px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 28px;
+}
+.wf-heading { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
+.wf-heading h1 { margin: 0 0 12px; font-size: clamp(32px,4.2vw,62px); line-height: 1.15; letter-spacing: -.045em; }
+.wf-heading p { margin: 0; color: var(--muted); line-height: 1.7; }
+.wf-next { background: #191919; color: white; padding: 9px 14px; border-radius: 10px; font-size: 12px; text-decoration: none; white-space: nowrap; }
+.wf-diagram { margin: clamp(36px,8vh,102px) 0 0; text-align: center; --wf-line: #b9bdc5; }
+.wf-tile { display: grid; place-items: center; margin: auto; width: 57px; height: 57px; border-radius: 18px; background: #ededed; color: #141414; }
+.wf-tile svg { width: 27px; height: 27px; }
+.wf-root .wf-tile { width: 68px; height: 68px; background: #151515; border-radius: 22px; }
+.wf-root .wf-tile svg { width: 40px; height: 40px; }
+.wf-root h2 { font-size: 18px; margin: 11px 0 0; }
+.wf-root::after { content: ""; display: block; height: 26px; width: 1px; background: var(--wf-line); margin: 9px auto 0; }
+.wf-branches { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); position: relative; }
+.wf-branches::before { content: ""; position: absolute; top: 0; left: 16.666%; right: 16.666%; height: 22px; border: 1px solid var(--wf-line); border-bottom: 0; border-radius: 16px 16px 0 0; }
+.wf-branch { position: relative; min-width: 0; padding: 29px 10px 0; }
+.wf-branch:nth-child(2)::before { content: ""; position: absolute; height: 22px; left: 50%; top: 0; border-left: 1px solid var(--wf-line); }
+.wf-branch:nth-child(2) .wf-branch-head .wf-tile { background: #8eb5ff; }
+.wf-branch-head h3 { margin: 11px 0 3px; font-size: clamp(15px,1.7vw,23px); }
+.wf-branch-head p { margin: 0; font-size: 12px; color: var(--muted); }
+.wf-steps { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; list-style: none; margin: 15px 0 0; padding: 32px 0 0; position: relative; }
+.wf-steps::before { content: ""; position: absolute; top: 0; left: 50%; height: 14px; border-left: 1px solid var(--wf-line); }
+.wf-steps::after { content: ""; position: absolute; top: 13px; left: 24%; right: 24%; height: 13px; border: 1px solid var(--wf-line); border-bottom: 0; border-radius: 9px 9px 0 0; }
+.wf-output-icon { width: 45px; height: 45px; border-radius: 14px; }
+.wf-output-icon svg { width: 22px; height: 22px; }
+.wf-step h4 { font-size: 13px; font-weight: 550; margin: 9px 0 0; line-height: 1.5; }
+#methodology { scroll-margin-top: 16px; }
+@media(max-width:700px) {
+  .wf-page { min-height: auto; padding: 8px 0 32px; }
+  .wf-heading { flex-wrap: wrap; }
+  .wf-branches { grid-template-columns: 1fr; gap: 12px; }
+  .wf-branches::before,.wf-branch:nth-child(2)::before { display: none; }
+  .wf-branch { border: 1px solid var(--line); border-radius: 17px; padding: 14px; }
+}
+@media print { .wf-page { min-height: 0; break-after: page; } .wf-next { display: none; } }
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior: auto; } }
+
+.wf-page {
+  min-height: 0;
+  margin: clamp(42px, 4vw, 64px) 0 0;
+  padding: clamp(24px,4.2vw,64px) clamp(14px,3vw,44px);
+  border: 0;
+  border-radius: clamp(20px,2.4vw,36px);
+  background: #0e0e0e;
+  color: #f6f6f8;
+}
+.wf-diagram { margin: 0; --wf-line: #4b4e58; }
+.wf-tile,.wf-branch:nth-child(2) .wf-branch-head .wf-tile { background: #1c1e23; color: #f6f6f8; }
+.wf-root .wf-tile { background: #fafafa; }
+.wf-branch-head p { color: #afb0ba; }
+@media(max-width:700px) { .wf-branch { border-color: #33353d; } }
+@media print { .wf-page { break-after: auto; break-inside: avoid; } }
+
+.wf-page { padding-block: clamp(34px,5.2vw,78px); }
+.wf-root::after { height: 34px; }
+.wf-branches::before,.wf-branch:nth-child(2)::before { height: 32px; }
+.wf-branch { padding-top: 40px; }
+.wf-steps { margin-top: 21px; padding-top: 42px; }
+.wf-steps::before { height: 18px; }
+.wf-steps::after { top: 17px; height: 19px; }
+
+@media(max-width:700px) { .wf-branch { padding-top: 14px; } }
+
+
+.wf-light { display: none; pointer-events: none; position: absolute; inset: 0 0 auto; width: 100%; overflow: visible; }
+.wf-light-primary { height: 67px; top: -34px; }
+.wf-light-secondary { height: 37px; }
+@media screen and (prefers-reduced-motion:no-preference) {
+  .wf-light { display: block; }
+}
+@media(max-width:700px) { .wf-light-primary { display: none; } }
+
+.wf-light { display: block; }
+.wf-root::after,.wf-branches::before,.wf-branch:nth-child(2)::before,
+.wf-steps::before,.wf-steps::after { visibility: hidden; }
+@media screen and (prefers-reduced-motion:reduce) { .wf-light g[mask] { display: none; } }
+@media print { .wf-light g[mask] { display: none; } }
+@media(max-width:700px) {
+  .wf-light-primary { display: none; }
+  .wf-root::after { visibility: visible; }
+}
+
+.wf-diagram { --wf-line: #8580b7; }
+.wf-track { opacity: .3; filter: drop-shadow(0 0 2px #8d82e798) drop-shadow(0 0 5px #7869d94d); }
+@media(max-width:700px) { .wf-root::after { opacity: .3; box-shadow: 0 0 5px #8d82e780; } }
+.methodology .page { padding-top: 70px; }
+</style></head><body class="methodology"><main class="page"><section class="hero" id="methodology"><div><h1>AI Native 设计方法论</h1><p class="subtitle">从问题定义到资产复用的五步闭环</p></div><p class="hero-copy"><strong>人主导设计决策，AI 扩展探索与实现能力。</strong><br>以问题和上下文启动设计，通过阶段判断与体验检查推进方案，让每次实践都为下一次任务积累可用经验。</p></section>
+<section class="principles" aria-label="三个设计原则"><article class="principle"><b>i.</b><div><h2>上下文先行</h2><p>先明确目标、规范与边界，再生成方案。</p></div></article><article class="principle"><b>ii.</b><div><h2>体验驱动</h2><p>以用户任务和体验质量判断方案价值。</p></div></article><article class="principle"><b>iii.</b><div><h2>有效经验复用</h2><p>将可复用的规则与结果带入下一次任务。</p></div></article></section>
+<section class="panel" aria-labelledby="workflow-title"><div class="section-head"><h2 id="workflow-title">五步设计闭环 <span class="micro">/ DESIGN WORKFLOW</span></h2></div><div class="workflow"><article class="step"><span class="step-no">01</span><h3>定义问题</h3><p class="step-en">DEFINE</p><div class="task"><label>HUMAN / 人主导</label><p>明确用户任务、业务目标与边界</p></div><div class="task ai"><label>AI / 辅助执行</label><p>整理资料，辅助拆解需求</p></div><div class="output"><span>OUTPUT</span>任务 Brief · 验收标准</div></article><article class="step"><span class="step-no">02</span><h3>构建上下文</h3><p class="step-en">CONTEXT</p><div class="task"><label>HUMAN / 人主导</label><p>提供规范、参考与关键约束</p></div><div class="task ai"><label>AI / 辅助执行</label><p>归纳信息，组织可执行输入</p></div><div class="output"><span>OUTPUT</span>规范 · 参考 · 约束</div></article><article class="step"><span class="step-no">03</span><h3>协同探索</h3><p class="step-en">CO-CREATE</p><div class="task"><label>HUMAN / 人主导</label><p>选择方向，分阶段确认方案</p></div><div class="task ai"><label>AI / 辅助执行</label><p>发散视觉，生成内容与原型</p></div><div class="output"><span>OUTPUT</span>候选方案 · 可体验小样</div></article><article class="step"><span class="step-no">04</span><h3>验证迭代</h3><p class="step-en">VALIDATE</p><div class="task"><label>HUMAN / 人主导</label><p>判断体验与质量，决定取舍</p></div><div class="task ai"><label>AI / 辅助执行</label><p>辅助检查，按反馈局部修正</p></div><div class="output"><span>OUTPUT</span>问题记录 · 迭代方案</div></article><article class="step"><span class="step-no">05</span><h3>沉淀复用</h3><p class="step-en">REUSE</p><div class="task"><label>HUMAN / 人主导</label><p>提炼有效规则，标记适用边界</p></div><div class="task ai"><label>AI / 辅助执行</label><p>整理过程、素材与代码</p></div><div class="output"><span>OUTPUT</span>设计资产 · 流程记录</div></article></div><div class="loop"><span>沉淀结果回到上游，成为下一次设计的上下文</span></div><div class="gate"><b>阶段判断点</b><span>问题是否明确 → 输入是否充分 → 方向是否成立 → 体验是否达标 → 哪些经验值得复用</span></div></section>
+<section class="wf-page" aria-labelledby="workflow">
+  <section class="wf-diagram" aria-labelledby="workflow">
+    <div class="wf-root">
+      <div class="wf-tile" aria-hidden="true">
+        <svg viewBox="0 0 48 48">
+          <defs><linearGradient id="spark" x2="1" y2="1"><stop stop-color="#5676ed"/><stop offset="1" stop-color="#b688e7"/></linearGradient></defs>
+          <path fill="url(#spark)" d="M22 7c3 0 4 10 8 13s10 3 10 6-8 4-11 7-4 11-7 11-4-8-7-11S3 29 3 26s8-4 12-7 4-12 7-12Zm17-3c1 0 2 4 3 5s5 2 5 3-4 2-5 3-2 5-3 5-2-4-3-5-5-2-5-3 4-2 5-3 2-5 3-5Z"/>
+        </svg>
+      </div>
+      <h2 id="workflow">AI Workflow</h2>
+    </div>
+    <div class="wf-branches"><svg class="wf-light wf-light-primary" viewBox="0 0 300 67" preserveAspectRatio="none" aria-hidden="true"><defs><radialGradient id="wf-glow-1"><stop stop-color="#e2ddff"/><stop offset=".36" stop-color="#aaa1ff" stop-opacity=".9"/><stop offset=".73" stop-color="#796ce8" stop-opacity=".45"/><stop offset="1" stop-color="#796ce8" stop-opacity="0"/></radialGradient><mask id="wf-glow-1-track" maskUnits="userSpaceOnUse" x="0" y="0" width="300" height="67"><path d="M150 1 V35" fill="none" stroke="white" stroke-width="1.65" vector-effect="non-scaling-stroke"/><path d="M150 35 H54 Q50 35 50 51 V67" fill="none" stroke="white" stroke-width="1.65" vector-effect="non-scaling-stroke"/><path d="M150 35 H246 Q250 35 250 51 V67" fill="none" stroke="white" stroke-width="1.65" vector-effect="non-scaling-stroke"/><path d="M150 35 V67" fill="none" stroke="white" stroke-width="1.65" vector-effect="non-scaling-stroke"/></mask></defs><g class="wf-track"><path d="M150 1 V35" fill="none" stroke="var(--wf-line)" stroke-width="1" vector-effect="non-scaling-stroke"/><path d="M150 35 H54 Q50 35 50 51 V67" fill="none" stroke="var(--wf-line)" stroke-width="1" vector-effect="non-scaling-stroke"/><path d="M150 35 H246 Q250 35 250 51 V67" fill="none" stroke="var(--wf-line)" stroke-width="1" vector-effect="non-scaling-stroke"/><path d="M150 35 V67" fill="none" stroke="var(--wf-line)" stroke-width="1" vector-effect="non-scaling-stroke"/></g><g mask="url(#wf-glow-1-track)"><ellipse rx="14" ry="20" fill="url(#wf-glow-1)" opacity="0"><animateMotion path="M150 1 V35" dur="3.03s" repeatCount="indefinite" calcMode="linear" keyTimes="0.000000;0.165016;0.669967;1" keyPoints="0;1;1;1"/><animate attributeName="opacity" dur="3.03s" repeatCount="indefinite" keyTimes="0.000000;0.024751;0.135313;0.165016;0.669967;1" values="0;1;1;0;0;0"/></ellipse><ellipse rx="35" ry="20" fill="url(#wf-glow-1)" opacity="0"><animateMotion path="M150 35 H54 Q50 35 50 51 V67" dur="3.03s" repeatCount="indefinite" calcMode="linear" keyTimes="0.000000;0.135313;0.669967;1" keyPoints="0;0;1;1"/><animate attributeName="opacity" dur="3.03s" repeatCount="indefinite" keyTimes="0.000000;0.135313;0.160066;0.640264;0.669967;1" values="0;0;1;1;0;0"/></ellipse><ellipse rx="35" ry="20" fill="url(#wf-glow-1)" opacity="0"><animateMotion path="M150 35 H246 Q250 35 250 51 V67" dur="3.03s" repeatCount="indefinite" calcMode="linear" keyTimes="0.000000;0.135313;0.669967;1" keyPoints="0;0;1;1"/><animate attributeName="opacity" dur="3.03s" repeatCount="indefinite" keyTimes="0.000000;0.135313;0.160066;0.640264;0.669967;1" values="0;0;1;1;0;0"/></ellipse><ellipse rx="14" ry="20" fill="url(#wf-glow-1)" opacity="0"><animateMotion path="M150 35 V67" dur="3.03s" repeatCount="indefinite" calcMode="linear" keyTimes="0.000000;0.135313;0.316832;0.669967;1" keyPoints="0;0;1;1;1"/><animate attributeName="opacity" dur="3.03s" repeatCount="indefinite" keyTimes="0.000000;0.135313;0.160066;0.287128;0.316832;0.669967;1" values="0;0;1;1;0;0;0"/></ellipse></g></svg>
+      <section class="wf-branch">
+        <div class="wf-branch-head">
+          <div class="wf-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18v-1.5a3 3 0 0 0-1.1-2.3 6.5 6.5 0 1 1 8.2 0 3 3 0 0 0-1.1 2.3V18M9 18h6m-5 3h4"/></svg></div>
+          <h3>AI for Thinking</h3><p>设计思考</p>
+        </div>
+        <ul class="wf-steps"><svg class="wf-light wf-light-secondary" viewBox="0 0 300 37" preserveAspectRatio="none" aria-hidden="true"><defs><radialGradient id="wf-glow-2"><stop stop-color="#e2ddff"/><stop offset=".36" stop-color="#aaa1ff" stop-opacity=".9"/><stop offset=".73" stop-color="#796ce8" stop-opacity=".45"/><stop offset="1" stop-color="#796ce8" stop-opacity="0"/></radialGradient><mask id="wf-glow-2-track" maskUnits="userSpaceOnUse" x="0" y="0" width="300" height="37"><path d="M150 0 V17" fill="none" stroke="white" stroke-width="1.65" vector-effect="non-scaling-stroke"/><path d="M150 17 H76 Q72 17 72 26 V36" fill="none" stroke="white" stroke-width="1.65" vector-effect="non-scaling-stroke"/><path d="M150 17 H224 Q228 17 228 26 V36" fill="none" stroke="white" stroke-width="1.65" vector-effect="non-scaling-stroke"/></mask></defs><g class="wf-track"><path d="M150 0 V17" fill="none" stroke="var(--wf-line)" stroke-width="1" vector-effect="non-scaling-stroke"/><path d="M150 17 H76 Q72 17 72 26 V36" fill="none" stroke="var(--wf-line)" stroke-width="1" vector-effect="non-scaling-stroke"/><path d="M150 17 H224 Q228 17 228 26 V36" fill="none" stroke="var(--wf-line)" stroke-width="1" vector-effect="non-scaling-stroke"/></g><g mask="url(#wf-glow-2-track)"><ellipse rx="13" ry="20" fill="url(#wf-glow-2)" opacity="0"><animateMotion path="M150 0 V17" dur="3.03s" repeatCount="indefinite" calcMode="linear" keyTimes="0.000000;0.165016;0.669967;1" keyPoints="0;1;1;1"/><animate attributeName="opacity" dur="3.03s" repeatCount="indefinite" keyTimes="0.000000;0.029704;0.115511;0.165016;0.669967;1" values="0;1;1;0;0;0"/></ellipse><ellipse rx="32" ry="20" fill="url(#wf-glow-2)" opacity="0"><animateMotion path="M150 17 H76 Q72 17 72 26 V36" dur="3.03s" repeatCount="indefinite" calcMode="linear" keyTimes="0.000000;0.135313;0.669967;1" keyPoints="0;0;1;1"/><animate attributeName="opacity" dur="3.03s" repeatCount="indefinite" keyTimes="0.000000;0.135313;0.165016;0.620463;0.669967;1" values="0;0;1;1;0;0"/></ellipse><ellipse rx="32" ry="20" fill="url(#wf-glow-2)" opacity="0"><animateMotion path="M150 17 H224 Q228 17 228 26 V36" dur="3.03s" repeatCount="indefinite" calcMode="linear" keyTimes="0.000000;0.135313;0.669967;1" keyPoints="0;0;1;1"/><animate attributeName="opacity" dur="3.03s" repeatCount="indefinite" keyTimes="0.000000;0.135313;0.165016;0.620463;0.669967;1" values="0;0;1;1;0;0"/></ellipse></g></svg><li class="wf-step"><span class="wf-tile wf-output-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5 M18 11a7 7 0 1 1-14 0 7 7 0 0 1 14 0"/></svg></span><h4>信息分析与洞察</h4></li><li class="wf-step"><span class="wf-tile wf-output-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6v5H9z M3 16h6v5H3z M15 16h6v5h-6z M12 8v4m-6 4v-4h12v4"/></svg></span><h4>需求拆解与方案推演</h4></li></ul>
+      </section>
+      <section class="wf-branch">
+        <div class="wf-branch-head">
+          <div class="wf-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m3 21 5.5-1.5L21 7l-4-4L4.5 15.5 3 21Zm2-5 3 3m6-13 4 4"/></svg></div>
+          <h3>AI for Making</h3><p>设计生产</p>
+        </div>
+        <ul class="wf-steps"><svg class="wf-light wf-light-secondary" viewBox="0 0 300 37" preserveAspectRatio="none" aria-hidden="true"><defs><radialGradient id="wf-glow-3"><stop stop-color="#e2ddff"/><stop offset=".36" stop-color="#aaa1ff" stop-opacity=".9"/><stop offset=".73" stop-color="#796ce8" stop-opacity=".45"/><stop offset="1" stop-color="#796ce8" stop-opacity="0"/></radialGradient><mask id="wf-glow-3-track" maskUnits="userSpaceOnUse" x="0" y="0" width="300" height="37"><path d="M150 0 V17" fill="none" stroke="white" stroke-width="1.65" vector-effect="non-scaling-stroke"/><path d="M150 17 H76 Q72 17 72 26 V36" fill="none" stroke="white" stroke-width="1.65" vector-effect="non-scaling-stroke"/><path d="M150 17 H224 Q228 17 228 26 V36" fill="none" stroke="white" stroke-width="1.65" vector-effect="non-scaling-stroke"/></mask></defs><g class="wf-track"><path d="M150 0 V17" fill="none" stroke="var(--wf-line)" stroke-width="1" vector-effect="non-scaling-stroke"/><path d="M150 17 H76 Q72 17 72 26 V36" fill="none" stroke="var(--wf-line)" stroke-width="1" vector-effect="non-scaling-stroke"/><path d="M150 17 H224 Q228 17 228 26 V36" fill="none" stroke="var(--wf-line)" stroke-width="1" vector-effect="non-scaling-stroke"/></g><g mask="url(#wf-glow-3-track)"><ellipse rx="13" ry="20" fill="url(#wf-glow-3)" opacity="0"><animateMotion path="M150 0 V17" dur="3.03s" repeatCount="indefinite" calcMode="linear" keyTimes="0.000000;0.165016;0.669967;1" keyPoints="0;1;1;1"/><animate attributeName="opacity" dur="3.03s" repeatCount="indefinite" keyTimes="0.000000;0.029704;0.115511;0.165016;0.669967;1" values="0;1;1;0;0;0"/></ellipse><ellipse rx="32" ry="20" fill="url(#wf-glow-3)" opacity="0"><animateMotion path="M150 17 H76 Q72 17 72 26 V36" dur="3.03s" repeatCount="indefinite" calcMode="linear" keyTimes="0.000000;0.135313;0.669967;1" keyPoints="0;0;1;1"/><animate attributeName="opacity" dur="3.03s" repeatCount="indefinite" keyTimes="0.000000;0.135313;0.165016;0.620463;0.669967;1" values="0;0;1;1;0;0"/></ellipse><ellipse rx="32" ry="20" fill="url(#wf-glow-3)" opacity="0"><animateMotion path="M150 17 H224 Q228 17 228 26 V36" dur="3.03s" repeatCount="indefinite" calcMode="linear" keyTimes="0.000000;0.135313;0.669967;1" keyPoints="0;0;1;1"/><animate attributeName="opacity" dur="3.03s" repeatCount="indefinite" keyTimes="0.000000;0.135313;0.165016;0.620463;0.669967;1" values="0;0;1;1;0;0"/></ellipse></g></svg><li class="wf-step"><span class="wf-tile wf-output-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v16H3z M3 15l6-6 5 5 3-3 4 4 M16 8h.01"/></svg></span><h4>视觉探索与素材生成</h4></li><li class="wf-step"><span class="wf-tile wf-output-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3v17l5-5 4 6 3-2-4-6 7-1z"/></svg></span><h4>交互原型与体验验证</h4></li></ul>
+      </section>
+      <section class="wf-branch">
+        <div class="wf-branch-head">
+          <div class="wf-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 3l-4 18"/></svg></div>
+          <h3>AI for Building</h3><p>实现与构建</p>
+        </div>
+        <ul class="wf-steps"><svg class="wf-light wf-light-secondary" viewBox="0 0 300 37" preserveAspectRatio="none" aria-hidden="true"><defs><radialGradient id="wf-glow-4"><stop stop-color="#e2ddff"/><stop offset=".36" stop-color="#aaa1ff" stop-opacity=".9"/><stop offset=".73" stop-color="#796ce8" stop-opacity=".45"/><stop offset="1" stop-color="#796ce8" stop-opacity="0"/></radialGradient><mask id="wf-glow-4-track" maskUnits="userSpaceOnUse" x="0" y="0" width="300" height="37"><path d="M150 0 V17" fill="none" stroke="white" stroke-width="1.65" vector-effect="non-scaling-stroke"/><path d="M150 17 H76 Q72 17 72 26 V36" fill="none" stroke="white" stroke-width="1.65" vector-effect="non-scaling-stroke"/><path d="M150 17 H224 Q228 17 228 26 V36" fill="none" stroke="white" stroke-width="1.65" vector-effect="non-scaling-stroke"/></mask></defs><g class="wf-track"><path d="M150 0 V17" fill="none" stroke="var(--wf-line)" stroke-width="1" vector-effect="non-scaling-stroke"/><path d="M150 17 H76 Q72 17 72 26 V36" fill="none" stroke="var(--wf-line)" stroke-width="1" vector-effect="non-scaling-stroke"/><path d="M150 17 H224 Q228 17 228 26 V36" fill="none" stroke="var(--wf-line)" stroke-width="1" vector-effect="non-scaling-stroke"/></g><g mask="url(#wf-glow-4-track)"><ellipse rx="13" ry="20" fill="url(#wf-glow-4)" opacity="0"><animateMotion path="M150 0 V17" dur="3.03s" repeatCount="indefinite" calcMode="linear" keyTimes="0.000000;0.165016;0.669967;1" keyPoints="0;1;1;1"/><animate attributeName="opacity" dur="3.03s" repeatCount="indefinite" keyTimes="0.000000;0.029704;0.115511;0.165016;0.669967;1" values="0;1;1;0;0;0"/></ellipse><ellipse rx="32" ry="20" fill="url(#wf-glow-4)" opacity="0"><animateMotion path="M150 17 H76 Q72 17 72 26 V36" dur="3.03s" repeatCount="indefinite" calcMode="linear" keyTimes="0.000000;0.135313;0.669967;1" keyPoints="0;0;1;1"/><animate attributeName="opacity" dur="3.03s" repeatCount="indefinite" keyTimes="0.000000;0.135313;0.165016;0.620463;0.669967;1" values="0;0;1;1;0;0"/></ellipse><ellipse rx="32" ry="20" fill="url(#wf-glow-4)" opacity="0"><animateMotion path="M150 17 H224 Q228 17 228 26 V36" dur="3.03s" repeatCount="indefinite" calcMode="linear" keyTimes="0.000000;0.135313;0.669967;1" keyPoints="0;0;1;1"/><animate attributeName="opacity" dur="3.03s" repeatCount="indefinite" keyTimes="0.000000;0.135313;0.165016;0.620463;0.669967;1" values="0;0;1;1;0;0"/></ellipse></g></svg><li class="wf-step"><span class="wf-tile wf-output-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v16H3z M3 8h18 M9 11l-3 3 3 3m6-6 3 3-3 3"/></svg></span><h4>HTML 实现与交付</h4></li><li class="wf-step"><span class="wf-tile wf-output-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg></span><h4>设计工具开发</h4></li></ul>
+      </section>
+    </div>
+  </section></section>
+</main></body></html>

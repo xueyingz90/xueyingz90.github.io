@@ -3,9 +3,9 @@
 3:I[97363,["$2"],"default"]
 4:I[46305,["$2"],"default"]
 5:"/_next/static/chunks/0tg098pwsh7zr.js"
-6:"/_next/static/chunks/0ds6spfhe9tyv.js"
-7:"/_next/static/chunks/3a683lwa-v7du.js"
-8:"/_next/static/chunks/38tzuk-l2u1dl.js"
+6:"/_next/static/chunks/2nlnvbalnrok4.js"
+7:"/_next/static/chunks/2g-ciwfu8s_eu.js"
+8:"/_next/static/chunks/11wfuntoj1o42.js"
 9:I[51196,["$2","$5","$6","$7","$8"],""]
 a:I[22098,["$2"],"PortfolioSound"]
 b:"PortfolioReturnTransition"
@@ -22,14 +22,14 @@ c:I[41110,["$2"],"$b"]
 20:I[28035,["$2"],"IconMark"]
 :HL["/_next/static/chunks/13oyzjyb423vo.css","style"]
 :HL["/_next/static/chunks/126_x4upwtt4g.css","style"]
-:HL["/_next/static/chunks/3n3arlplhi1ka.css","style"]
+:HL["/_next/static/chunks/05drny8vds23d.css","style"]
 e:X
 14:X
 14:C
-15:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L17",null,{"next":{"slug":"ai-design-workflow","titleZh":"AI 设计工作流探索"}}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/126_x4upwtt4g.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3n3arlplhi1ka.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0ds6spfhe9tyv.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/3a683lwa-v7du.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/38tzuk-l2u1dl.js","async":true}]],["$","$L18",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1a"}]}]]}],"p":"$@1b","v":null,"s":"$e"}}]]
+15:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L17",null,{"next":{"slug":"ai-design-workflow","titleZh":"AI 设计工作流探索"}}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/126_x4upwtt4g.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/05drny8vds23d.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2nlnvbalnrok4.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2g-ciwfu8s_eu.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/11wfuntoj1o42.js","async":true}]],["$","$L18",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1a"}]}]]}],"p":"$@1b","v":null,"s":"$e"}}]]
 12:[["children",{"s":{"n":"slug","t":"d","k":"ai-product-experience","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@13","v":"$14","s":"$e"},"c":"$Q15"}]]
 f:[["children",{"s":"work","h":131168,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/0tg098pwsh7zr.js","async":true}]],["$","$L10",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]]}],"p":"$@11","v":null,"s":"$e"},"c":"$Q12"}]]
-0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/13oyzjyb423vo.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2buz72nby3mes.js","async":true}]],["$","html",null,{"lang":"zh-CN","children":["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main","children":"跳到主要内容"}],["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","main",null,{"className":"not-found","children":[["$","span",null,{"children":"404 / NOT FOUND"}],["$","h1",null,{"children":"A little off track."}],["$","p",null,{"children":"这个页面还不存在，回到作品集继续浏览。"}],["$","$L9",null,{"href":"/","children":"返回首页 ↗"}]]}],[]]}],["$","$La",null,{}],["$","$Lc",null,{}]]}]}]]}],"p":"$@d","v":null,"s":"$e"},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"AI 产品体验设计 — 张雪莹"}],["$","meta","1",{"name":"description","content":"雪莹的个人设计作品集。探索 AI 产品体验、AI 设计工作流、智能终端、商业产品与营销视觉。"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/icon.svg?icon.0491i68b3b_yx.svg","sizes":"any","type":"image/svg+xml"}],["$","$L20","4",{}]]}]}],null]}],null]}],"p":"$@21","v":null,"s":"$e"}},"a":"$@22","u":"$@23","b":"03FDew8WL4vGg3t9EtRNt"}
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/13oyzjyb423vo.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2buz72nby3mes.js","async":true}]],["$","html",null,{"lang":"zh-CN","children":["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main","children":"跳到主要内容"}],["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","main",null,{"className":"not-found","children":[["$","span",null,{"children":"404 / NOT FOUND"}],["$","h1",null,{"children":"A little off track."}],["$","p",null,{"children":"这个页面还不存在，回到作品集继续浏览。"}],["$","$L9",null,{"href":"/","children":"返回首页 ↗"}]]}],[]]}],["$","$La",null,{}],["$","$Lc",null,{}]]}]}]]}],"p":"$@d","v":null,"s":"$e"},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"AI 产品体验设计 — 张雪莹"}],["$","meta","1",{"name":"description","content":"雪莹的个人设计作品集。探索 AI 产品体验、AI 设计工作流、智能终端、商业产品与营销视觉。"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/icon.svg?icon.0491i68b3b_yx.svg","sizes":"any","type":"image/svg+xml"}],["$","$L20","4",{}]]}]}],null]}],null]}],"p":"$@21","v":null,"s":"$e"}},"a":"$@22","u":"$@23","b":"Z9DH20XVmu9HvVMxC2ZVx"}
 1a:null
 e:300
 23:true
