@@ -1,7 +1,7 @@
 {
   "source": "xueyingz90/xueying-portfolio",
-  "version": "52524a839d5d609bf1501d987def257882180424",
-  "builtAt": "2026-12-15T16:48:39.699Z",
+  "version": "53c2a15fec87d9ca718083e4faf8d39465f65e59",
+  "builtAt": "2026-12-15T17:53:36.824Z",
   "checks": [
     {
       "path": "/_next/static/chunks/05drny8vds23d.css",
@@ -21,39 +21,39 @@
     },
     {
       "path": "/index.html",
-      "sha256": "21776da1eeb0667766690e6834c64ba629e7416feaa252c85a752bf85eb90a4c"
+      "sha256": "0f19f6d7233710f3f286cdeee130e918f425b411af49cc8d19716c5fe73d1473"
     },
     {
       "path": "/work/ai-design-workflow/index.html",
-      "sha256": "4568988be47c9b86e48c4a9d076791bf225fa8a9cac784ae9cb6c0d67d640ff1"
+      "sha256": "4ddcd73495151db6c6f20ca68fc1e3f747e46931760b18e55c73f1174f84dcc0"
     },
     {
       "path": "/work/ai-product-experience/index.html",
-      "sha256": "9cb09836951cdd2159af73a9bd0399eb9992bfc99bc8b3a12b72460e470c142b"
+      "sha256": "b94fca84b290e2f0e7580cfdf1c24e512af944791b9132d3a8dbd063f86b301b"
     },
     {
       "path": "/work/ai-product-experience/speaking/index.html",
-      "sha256": "e585e5947d0c89641307caf4e1e741c6b1d700d56ae5a01059ee2571f138a7fd"
+      "sha256": "5ad0bdf803db228ab9fbf118ced25ebbf0cff7954833f8c073ae7c899e6cf8df"
     },
     {
       "path": "/work/b2b-marketplace/index.html",
-      "sha256": "f9d7fcc4f9fe77587dc239c5958d1742e3593dc8589a7206f3dec286d0b6e6ac"
+      "sha256": "65f28768c13642f768c9c73f5da6c53c804ecb7a9f27d6f7da3f3942d37c9a88"
     },
     {
       "path": "/work/commercial-product-experience/index.html",
-      "sha256": "3830bbcb6a78a8009078744da9bac1861b1a746249dc9c91bdbe3c4bdfc5a013"
+      "sha256": "b05314fe334b70a130a0ae89d64002f4674c74c151fafe94202f8ff5c61bd62a"
     },
     {
       "path": "/work/icon-lab/index.html",
-      "sha256": "dc2448a11f1d03fcea30db74ac090130ca45a1bcb8548dfbe02d461da61eeb9f"
+      "sha256": "2d5742a4d2ad74e94b5be6675416958a7bd26c7cb92c50f6ab011005f8229629"
     },
     {
       "path": "/work/in6-wallpaper/index.html",
-      "sha256": "cf46fd363aa0d66b69cb5bf833bbd25e256cdb1eefc49ae5f6bf0bbad0e813af"
+      "sha256": "a25f49b07fcf06e6789cca687abe7f9d451fd1931cd2386d47a760e351518b01"
     },
     {
       "path": "/work/smart-device-experience/index.html",
-      "sha256": "fbe219b24b48dec39bb262326505dd8fc0f3b384e6b3e399c3c9dcb1280feb71"
+      "sha256": "7a69c047e7a7e6ac4558a07b0668444801d7dcbd2726e1597331f6d205e46e9e"
     }
   ]
 }
