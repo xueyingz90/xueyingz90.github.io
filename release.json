@@ -1,19 +1,19 @@
 {
   "source": "xueyingz90/xueying-portfolio",
-  "version": "53c2a15fec87d9ca718083e4faf8d39465f65e59",
-  "builtAt": "2026-12-15T17:53:36.824Z",
+  "version": "2a68450267ba6e96773172cee6c8ff75d91f1a8d",
+  "builtAt": "2026-12-15T18:15:04.958Z",
   "checks": [
     {
       "path": "/_next/static/chunks/05drny8vds23d.css",
       "sha256": "367dbaa750f29e05f78af4d1c4e3a73814a2a2ec41c6b5606eb98dad2c5d34c0"
     },
     {
-      "path": "/_next/static/chunks/126_x4upwtt4g.css",
-      "sha256": "a5d3c2615f0035286b64799f325b663b1f1e5f23c07ca3a794f87e97c1b2f218"
-    },
-    {
       "path": "/_next/static/chunks/13oyzjyb423vo.css",
       "sha256": "5137c2ca8b7b62ef10fb2aad4ede4ebf0050bd255f95f2506012b34c05b236a1"
+    },
+    {
+      "path": "/_next/static/chunks/1vai0ln1vaja0.css",
+      "sha256": "2c2863320974720e92b8baf94ce66ced1cf55314d2488f7196359a2ad7535109"
     },
     {
       "path": "/_next/static/chunks/3cawpmu_uekhg.css",
@@ -21,27 +21,27 @@
     },
     {
       "path": "/index.html",
-      "sha256": "0f19f6d7233710f3f286cdeee130e918f425b411af49cc8d19716c5fe73d1473"
+      "sha256": "bff55d9a372fcc364c58a1447d3634307d93dc3996ccd1594b7b48f0b2402e48"
     },
     {
       "path": "/work/ai-design-workflow/index.html",
-      "sha256": "4ddcd73495151db6c6f20ca68fc1e3f747e46931760b18e55c73f1174f84dcc0"
+      "sha256": "9e43ccfab3af4c9e276fbf53bfd56ae059ef246e1f9659836563586f9c231bd0"
     },
     {
       "path": "/work/ai-product-experience/index.html",
-      "sha256": "b94fca84b290e2f0e7580cfdf1c24e512af944791b9132d3a8dbd063f86b301b"
+      "sha256": "e7635b8e71c5af88db7050cbd35a6c35f7274a23800339799fc5034530911301"
     },
     {
       "path": "/work/ai-product-experience/speaking/index.html",
-      "sha256": "5ad0bdf803db228ab9fbf118ced25ebbf0cff7954833f8c073ae7c899e6cf8df"
+      "sha256": "c4c63f17efaab3b9d24093cc8d02b9239bad37cadbdaff9bac407e76f9898b53"
     },
     {
       "path": "/work/b2b-marketplace/index.html",
-      "sha256": "65f28768c13642f768c9c73f5da6c53c804ecb7a9f27d6f7da3f3942d37c9a88"
+      "sha256": "7ff92b8f831901324329e6ee0d8df4918b66fc4fca8d94c0c04e3247173dd7f1"
     },
     {
       "path": "/work/commercial-product-experience/index.html",
-      "sha256": "b05314fe334b70a130a0ae89d64002f4674c74c151fafe94202f8ff5c61bd62a"
+      "sha256": "4845ae4e3fe4985c412270bdd25b2eee4caf5119637259727e8452212aa36a7a"
     },
     {
       "path": "/work/icon-lab/index.html",
@@ -49,11 +49,11 @@
     },
     {
       "path": "/work/in6-wallpaper/index.html",
-      "sha256": "a25f49b07fcf06e6789cca687abe7f9d451fd1931cd2386d47a760e351518b01"
+      "sha256": "27512cc19c6a5e793d6835bdc424e0baa5c74a4c3f9930e65a23165b5258ff70"
     },
     {
       "path": "/work/smart-device-experience/index.html",
-      "sha256": "7a69c047e7a7e6ac4558a07b0668444801d7dcbd2726e1597331f6d205e46e9e"
+      "sha256": "791c812272b5e173c938611395a9e6544d24cf3ecaeec4e7b6c79e98897467c1"
     }
   ]
 }
