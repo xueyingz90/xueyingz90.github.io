@@ -1,7 +1,7 @@
 :HL["/_next/static/chunks/13oyzjyb423vo.css","style"]
 :HL["/_next/static/chunks/3x2qjxqpqkiub.css","style"]
-:HL["/_next/static/chunks/2cwdihhorau-l.css","style"]
+:HL["/_next/static/chunks/0bqn1bs6sf4wd.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"in6-wallpaper","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"work","h":131168,"c":"$Q2"}]]
-0:{"b":"Iq5fL1hFYSHEepQzpkOby","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"N7urmA-o61vFTWww8VOz9","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}

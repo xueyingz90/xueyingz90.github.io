@@ -51,15 +51,41 @@ export function mountIconLab(root) {
       image.click();
     }
   };
+  const cycles = new Map();
+  const cycleObserver = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      const cycle = cycles.get(entry.target);
+      if (entry.isIntersecting && entry.intersectionRatio >= 0.25) cycle.start();
+      else cycle.stop();
+    }
+  }, { threshold: [0, 0.25] });
   function choice(selector, apply) {
+    const group = $(selector);
     const list = all(selector + ' button');
-    list.forEach(
-      (item, i) =>
-        (item.onclick = () => {
-          list.forEach((b) => b.setAttribute('aria-pressed', b === item));
-          apply(i, item);
-        }),
-    );
+    let index = list.findIndex((b) => b.getAttribute('aria-pressed') === 'true');
+    let timer;
+    const delay = selector === '.versions' ? 2500 : selector === '.sizes' ? 5000 : 4500;
+    function select(i) {
+      index = i;
+      list.forEach((b, j) => b.setAttribute('aria-pressed', String(j === i)));
+      apply(i, list[i]);
+    }
+    function schedule(wait = delay) {
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        if (!document.hidden && !motionPreference.matches && !photo.open && !contents.open)
+          select((index + 1) % list.length);
+        schedule();
+      }, wait);
+    }
+    list.forEach((item, i) => {
+      item.onclick = () => {
+        select(i);
+        schedule(8000);
+      };
+    });
+    cycles.set(group, { start: schedule, stop: () => clearTimeout(timer) });
+    cycleObserver.observe(group);
   }
   choice('.spec', (i) => ($('.blueprint').dataset.which = i));
   choice('.decisions', (i) => ($('.annotated').dataset.focus = String(i)));
@@ -171,6 +197,8 @@ export function mountIconLab(root) {
   document.addEventListener('visibilitychange', syncVisibility);
 
   return () => {
+    cycleObserver.disconnect();
+    cycles.forEach((cycle) => cycle.stop());
     motionPreference?.removeEventListener?.('change', resetDemos);
     observer?.disconnect();
     document.removeEventListener('visibilitychange', syncVisibility);
