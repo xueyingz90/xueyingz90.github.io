@@ -1,0 +1,100 @@
+/* Shared by Next.js case pages and the embedded eye-glasses case. */
+.next-project {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  box-sizing: border-box;
+  background: #fff;
+  color: #161719;
+  border-top: 1px solid #e5e5e5;
+  scroll-snap-align: end;
+  scroll-snap-stop: always;
+  font-family: "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+.next-project .next-project-link {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  width: 100%;
+  min-height: clamp(184px, 24vh, 260px);
+  padding: clamp(32px, 4.5vw, 74px) clamp(24px, 5.3vw, 104px);
+  color: #161719;
+  text-decoration: none;
+  transition: background 180ms ease;
+}
+.next-project .next-project-link:hover {
+  background: #f4f4f4;
+}
+.next-project .next-project-link:focus-visible {
+  outline: 2px solid #161719;
+  outline-offset: -4px;
+}
+.next-project .next-project-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  min-width: 0;
+}
+.next-project .next-project-label {
+  color: #727477;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+.next-project .next-project-name {
+  color: #161719;
+  font-size: clamp(24px, 2.85vw, 48px);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.035em;
+  overflow-wrap: anywhere;
+}
+.next-project .next-project-arrow {
+  display: grid;
+  place-items: center;
+  color: #161719;
+  border: 1px solid #d6d6d6;
+  border-radius: 50%;
+  width: clamp(46px, 4.7vw, 72px);
+  height: clamp(46px, 4.7vw, 72px);
+  flex: 0 0 auto;
+  transition: background 180ms ease, color 180ms ease, border-color 180ms ease;
+}
+.next-project .next-project-arrow svg {
+  width: 42%;
+  height: 42%;
+  transition: transform 180ms ease;
+}
+.next-project .next-project-link:is(:hover, :focus-visible) .next-project-arrow {
+  background: #161719;
+  color: #fff;
+  border-color: #161719;
+}
+.next-project .next-project-link:hover .next-project-arrow svg {
+  transform: translate(2px, -2px);
+}
+@media (max-width: 600px) {
+  .next-project .next-project-link {
+    min-height: 156px;
+    gap: 16px;
+    padding: 28px 24px 72px;
+  }
+  .next-project .next-project-text {
+    gap: 8px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .next-project .next-project-link,
+  .next-project .next-project-arrow,
+  .next-project .next-project-arrow svg {
+    transition: none;
+  }
+}
+@media print {
+  .next-project {
+    display: none;
+  }
+}
